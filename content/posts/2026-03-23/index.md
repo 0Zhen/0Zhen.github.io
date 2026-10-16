@@ -139,4 +139,4 @@ THD 衡量訊號中非基頻成分佔整體的比例，是電力品質的關鍵�
 
 有興趣歡迎使用!
 
-[FFT Spectrum Analyser](https://0zhen.github.io/fft-analyser/)
+[FFT Spectrum Analyser](https://0zhen.github.io/motor-toolkit/tools/fft-analyser/)
