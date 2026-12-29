@@ -1,5 +1,5 @@
 baseURL = "https://0zhen.github.io/"
-languageCode = "zh-tw"
+locale = "zh-tw"
 title = "0箴"
 theme = "PaperMod"
 [pagination]
