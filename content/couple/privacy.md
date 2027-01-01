@@ -106,4 +106,4 @@ ShowToc: false
 
 ## 聯絡我們
 
-對這份政策或你的資料有任何問題，請寄信到：**（聯絡信箱待補）**
+對這份政策或你的資料有任何問題，請寄信到：[0zhen.apps@gmail.com](mailto:0zhen.apps@gmail.com)
